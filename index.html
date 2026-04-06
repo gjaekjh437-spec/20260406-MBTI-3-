@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>'전지적 독자 시점' MBTI 캐릭터 검사</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 메인 화면 -->
+        <div id="mainScreen" class="screen active">
+            <div class="main-content">
+                <h1 class="title">📖 전지적 독자 시점</h1>
+                <h2 class="subtitle">MBTI 비슷한 캐릭터 검사</h2>
+                <p class="description">당신의 성격 특성을 통해 '전지적 독자 시점'의 캐릭터를 찾아보세요!</p>
+                <img src="https://images.unsplash.com/photo-1516979187457-635ffe35ff81?w=400" alt="캐릭터 검사" class="main-image">
+                <button id="startBtn" class="btn btn-primary">검사 시작하기</button>
+            </div>
+        </div>
+
+        <!-- 퀴즈 화면 -->
+        <div id="quizScreen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <p class="progress-text"><span id="currentQuestion">1</span>/10</p>
+            </div>
+
+            <div class="quiz-content">
+                <h2 id="questionText" class="question"></h2>
+                
+                <div class="options-container">
+                    <label class="option-label">
+                        <input type="radio" name="answer" value="0" class="option-input">
+                        <div class="option-box" id="option0"></div>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="answer" value="1" class="option-input">
+                        <div class="option-box" id="option1"></div>
+                    </label>
+                    <label class="option-label">
+                        <input type="radio" name="answer" value="2" class="option-input">
+                        <div class="option-box" id="option2"></div>
+                    </label>
+                </div>
+
+                <button id="nextBtn" class="btn btn-primary" disabled>다음</button>
+            </div>
+        </div>
+
+        <!-- 결과 화면 -->
+        <div id="resultScreen" class="screen">
+            <div class="result-content">
+                <h1 class="result-title">당신의 MBTI</h1>
+                
+                <div class="result-mbti-box">
+                    <p id="resultMBTI" class="result-mbti-text">ISTJ</p>
+                </div>
+
+                <div class="character-card">
+                    <img id="characterImage" src="" alt="캐릭터" class="character-image">
+                    <h2 id="characterName" class="character-name">캐릭터</h2>
+                    <p id="characterDescription" class="character-description">캐릭터 설명</p>
+                </div>
+
+                <div class="button-group">
+                    <button id="restartBtn" class="btn btn-primary">회귀</button>
+                    <button id="shareBtn" class="btn btn-secondary">결과 공유하기</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
